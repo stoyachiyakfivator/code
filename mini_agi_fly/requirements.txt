@@ -1,0 +1,12 @@
+
+# PyTorch — нейросеть (CPU версия, если нет GPU)
+torch>=2.0.0
+
+# Ursina — 3D движок
+ursina>=5.0.0
+
+# NumPy — математика
+numpy>=1.24.0
+
+# Matplotlib — для опционального сохранения графиков
+matplotlib>=3.7.0

@@ -1,0 +1,17 @@
+# Сохранённые состояния мозга
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Зависимости
+venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
